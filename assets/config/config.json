@@ -1,0 +1,8 @@
+{
+  "calibration_frames": 60,
+  "ear_trigger_ratio": 0.75,
+  "mar_open_delta": 0.055,
+  "sobel_spike_factor": 1.35,
+  "cooldown_frames": 8,
+  "draw_landmarks": true
+}
